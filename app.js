@@ -57,6 +57,17 @@
     </article>
   `;
 
+  const renderResearchItem = (item) => `
+    <article class="research-card">
+      <a class="research-card-link" href="research.html?id=${encodeURIComponent(item.slug)}" aria-label="View research details for ${escapeHtml(item.title)}">
+        <span class="research-card-action">View research →</span>
+        <h3>${escapeHtml(item.title)}</h3>
+        ${item.description ? `<p>${escapeHtml(item.description)}</p>` : ""}
+        ${renderTags(item.tags)}
+      </a>
+    </article>
+  `;
+
   const renderPublication = (item) => `
     <article class="publication">
       ${item.image
@@ -119,7 +130,11 @@
     const container = document.querySelector(`#${name} .content-list`);
     if (!section || !container) return;
 
-    const renderer = name === "publications" ? renderPublication : renderStandardItem;
+    const renderer = name === "publications"
+      ? renderPublication
+      : name === "research"
+        ? renderResearchItem
+        : renderStandardItem;
     container.innerHTML = sectionHeading(section) + section.items.map(renderer).join("");
   };
 

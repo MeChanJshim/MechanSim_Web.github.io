@@ -167,6 +167,12 @@ button { font: inherit; }
   grid-column: 1 / -1;
 }
 .cards > article { margin: 0; }
+.research-card { padding: 0 !important; overflow: hidden; transition: transform .2s ease, box-shadow .2s ease; }
+.research-card:hover { transform: translateY(-3px); box-shadow: 0 12px 28px #17353b18; }
+.research-card-link { display: block; height: 100%; padding: 22px; color: inherit; }
+.research-card-link:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+.research-card-action { float: right; margin-left: 12px; color: var(--accent-dark); font-size: 12px; font-weight: 700; }
+.research-card h3 { margin-top: 0; }
 .tags { margin-top: 16px; }
 .tags span {
   padding: 5px 9px;
@@ -197,6 +203,20 @@ footer {
   color: var(--muted);
 }
 
+/* ---------- Research detail page ---------- */
+.detail-site { max-width: 900px; }
+.detail-nav { margin-bottom: 22px; }
+.back-link { font-weight: 700; }
+.research-detail { padding: 48px; border: 1px solid var(--line); border-radius: 22px; background: var(--paper); box-shadow: 0 18px 45px #17353b12; }
+.research-detail h1 { margin: 5px 0 12px; font-size: 46px; }
+.research-detail .lead { max-width: 720px; color: var(--muted); font-size: 18px; }
+.detail-section { margin-top: 40px; padding-top: 28px; border-top: 1px solid var(--line); }
+.detail-section h2 { font-size: 25px; }
+.detail-section li { margin: 9px 0; }
+.material-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+.material-list a { padding: 18px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); font-weight: 700; }
+.empty-material { color: var(--muted); }
+
 /* ---------- Mobile ---------- */
 @media (max-width: 700px) {
   .site { padding: 18px 12px; }
@@ -206,6 +226,8 @@ footer {
   .notice { align-items: flex-start; flex-wrap: wrap; }
   .tabs { margin-top: 8px; }
   .panels { padding: 25px 18px; }
+  .research-detail { padding: 28px 20px; }
+  .research-detail h1 { font-size: 36px; }
   .feature, .cards, .publication { grid-template-columns: 1fr; }
   .cards > .kicker, .cards > h2, .cards > .section-intro, .cards > .item-links { grid-column: auto; }
   .video { min-height: 360px; }

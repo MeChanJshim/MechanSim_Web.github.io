@@ -119,34 +119,49 @@ window.cvData = {
     // Copy one project object to add a project. tags and links are optional.
     items: [
       {
+        slug: "g-force",
         title: "G-Force",
         description: "Environment-encoder-driven RL variable admittance control.",
         tags: ["Reinforcement Learning", "Variable Admittance", "UR10e"],
-        links: []
+        overview: "G-Force studies how a robot can recognize changes in contact conditions and adapt its force-control behavior online. An environment encoder and reinforcement learning are combined with variable admittance control for robust physical interaction.",
+        highlights: ["Online adaptation to uncertain environment dynamics", "Learning-based tuning of variable admittance behavior", "Real-time validation on a UR10e robot"],
+        links: [{ label: "Research Video", url: "https://www.youtube.com/watch?v=AzlCFdNGAcQ" }]
       },
       {
+        slug: "fuzzy-adaptive-control",
         title: "Fuzzy Adaptive Force Control",
         description: "Dynamical-system force control for uncertain contact.",
         tags: ["Fuzzy Control", "Energy Tank", "ROS"],
-        links: []
+        overview: "This project develops a dynamical-system-based adaptive admittance controller for stable force interaction under uncertain contact conditions. Fuzzy adaptation adjusts the interaction behavior while passivity-oriented design supports safe energy exchange.",
+        highlights: ["Adaptive response to uncertain environment stiffness", "Fuzzy adjustment of admittance parameters", "Passivity-aware control using an energy tank"],
+        links: [{ label: "Paper", url: "https://www.mdpi.com/2079-9292/15/10/2045" }, { label: "Video", url: "https://youtu.be/mubC1dIKdCs" }, { label: "PDF", url: "assets/publications/electronics_2026_sim/paper/paper.pdf" }]
       },
       {
+        slug: "vibration-suppression",
         title: "Vibration Suppression",
         description: "Multi-channel filtering with online frequency analysis.",
         tags: ["FFT", "Filtering", "Indy7"],
+        overview: "This research investigates vibration suppression during robot contact tasks. Online frequency analysis identifies dominant vibration components, and multi-channel filtering reduces their influence on force feedback and motion.",
+        highlights: ["Online FFT-based frequency analysis", "Multi-channel signal filtering", "Experimental implementation with an Indy7 robot"],
         links: []
       },
       {
+        slug: "ft-sensor-calibration",
         title: "F/T Sensor Calibration",
         description: "Robotized calibration using direct control and neural networks.",
         tags: ["ANN", "F/T Sensor", "Xenomai"],
-        links: []
+        overview: "This project automates force/torque sensor calibration through controlled robot motion and data-driven modeling. Neural networks learn compensation relationships from calibration data for accurate multi-axis sensing.",
+        highlights: ["Robotized collection of calibration data", "Neural-network-based sensor compensation", "Real-time implementation with Xenomai"],
+        links: [{ label: "Related F/T Sensor Paper", url: "https://www.mdpi.com/1424-8220/26/3/871" }]
       },
       {
+        slug: "robotic-lapping",
         title: "Robotic Lapping",
         description: "Compliant tool paths for automated finishing.",
         tags: ["Tool Path", "Compliance", "Machining"],
-        links: []
+        overview: "Robotic lapping research combines compliant contact with tool-path generation to automate precision surface finishing. The work covers five-axis motion and large-work-surface manipulation.",
+        highlights: ["Compliant tool-path generation", "Five-axis robotic finishing", "Automation of large-surface lapping processes"],
+        links: [{ label: "Paper", url: "https://link.springer.com/article/10.1007/s40684-020-00274-8" }, { label: "Video", url: "https://www.youtube.com/watch?v=Wt-D9-4ZkpU" }]
       }
     ]
   },
