@@ -14,8 +14,8 @@
 window.cvData = {
   announcement: {
     label: "NEW",
-    text: "2026 publications on adaptive admittance control, robot teaching, bin-picking, and F/T sensing.",
-    tab: "publications"
+    text: "UR2026 presentation materials are now available.",
+    tab: "conferences"
   },
 
   highlights: {
@@ -25,14 +25,20 @@ window.cvData = {
 
     // Add a YouTube or other video URL here when it is ready.
     featuredVideo: {
-      label: "FEATURED RESEARCH VIDEO",
-      title: "Adaptive Robot Force Control",
-      description: "RL-based adaptation for physical interaction",
-      url: "https://www.youtube.com/watch?v=AzlCFdNGAcQ",
+      label: "FEATURED CONFERENCE VIDEO",
+      title: "UR2026 · RL-Based Adaptive Admittance Control",
+      description: "Mass–damping modulation for uncertain contact environments",
+      url: "https://www.youtube.com/watch?v=U51QuE50VPE",
       buttonLabel: "Watch video"
     },
 
     focusCards: [
+      {
+        label: "CONFERENCE",
+        title: "UR2026",
+        description: "RL-based adaptive admittance control via mass–damping modulation.",
+        links: [{ label: "View", tab: "conferences" }]
+      },
       {
         label: "CURRENT FOCUS",
         title: "G-Force",
@@ -49,6 +55,7 @@ window.cvData = {
 
     // Copy one object below to add a new notification.
     news: [
+      { date: "2026", title: "Presented RL-based adaptive admittance control research at UR2026" },
       { date: "2026", title: "Excellent Paper Award" },
       { date: "2026", title: "Adaptive admittance-control paper published in Electronics" },
       { date: "2025", title: "Visiting force-control researcher at NIST" }
@@ -125,7 +132,7 @@ window.cvData = {
         tags: ["Reinforcement Learning", "Variable Admittance", "UR10e"],
         overview: "G-Force studies how a robot can recognize changes in contact conditions and adapt its force-control behavior online. An environment encoder and reinforcement learning are combined with variable admittance control for robust physical interaction.",
         highlights: ["Online adaptation to uncertain environment dynamics", "Learning-based tuning of variable admittance behavior", "Real-time validation on a UR10e robot"],
-        links: [{ label: "Research Video", url: "https://www.youtube.com/watch?v=AzlCFdNGAcQ" }]
+        links: [{ label: "UR2026 Video", url: "https://www.youtube.com/watch?v=U51QuE50VPE" }, { label: "Research Video", url: "https://www.youtube.com/watch?v=AzlCFdNGAcQ" }]
       },
       {
         slug: "fuzzy-adaptive-control",
@@ -169,7 +176,7 @@ window.cvData = {
   publications: {
     kicker: "RESEARCH OUTPUT",
     title: "Publications",
-    intro: "Journal articles listed in my CV. See Google Scholar for the complete citation record.",
+    intro: "Journal articles and conference presentations are listed separately below. See Google Scholar for the complete citation record.",
     introLinks: [
       { label: "Google Scholar", url: "https://scholar.google.co.kr/citations?user=zD0o-50AAAAJ&hl=ko" }
     ],
@@ -181,6 +188,78 @@ window.cvData = {
      */
     items: [
       {
+        category: "Conference Presentations",
+        period: "UR2026 · 2026",
+        title: "RL-Based Adaptive Admittance Control via Mass–Damping Modulation in Uncertain Contact Environments",
+        authors: "**Sim, J.**",
+        links: [{ label: "Presentation Site", url: "https://zigzag-mountain-27e.notion.site/UR2026-391e5051909080b28829eb3ffb66d9ad" },
+                { label: "Video", url: "https://www.youtube.com/watch?v=U51QuE50VPE" }]
+      },
+      {
+        category: "Conference Presentations",
+        period: "Society for Standards, Certification and Safety · 2026",
+        title: "Test and Evaluation Standard for Compliance Control Performance to Ensure the Contact Safety and Performance of Field-Deployable Robotic Systems",
+        authors: "**Sim, J.**, Song, E. S., & Choi, H. R.",
+        links: []
+      },
+      {
+        category: "Conference Presentations",
+        period: "KSPE Combined Conference · 2020",
+        title: "Investigation of Optimum Machining Conditions Considering Compliance of Lapping Wheel",
+        authors: "**Shim, J.** & Lee, S. K.",
+        links: [{ label: "Video", url: "https://www.youtube.com/watch?v=_NHwmn5zmzo" }]
+      },
+      {
+        category: "Conference Presentations",
+        period: "ASPEN · 2019",
+        title: "Design and Control of a 5-Axis Manipulator for the Automatic Lapping Process",
+        authors: "**Shim, J.**, Park, S. K., Koh, D. G., Kim, J., & Lee, S. K.",
+        links: []
+      },
+      {
+        category: "Conference Presentations",
+        period: "KSPE Autumn Conference · 2019",
+        title: "Automatic Lapping System Tool Path Generation Using Direct Scanning and Bi-Cubic Spline",
+        authors: "**Shim, J.** & Lee, S. K.",
+        links: []
+      },
+      {
+        category: "Conference Presentations",
+        period: "KSPE Spring Conference · 2019",
+        title: "Analysis of a 5-Axis Manipulator for the Finishing Application Considering Robot Dynamic Model",
+        authors: "**Shim, J.**, Park, S. K., Koh, D. G., & Lee, S. K.",
+        links: []
+      },
+      {
+        category: "Conference Presentations",
+        period: "KSMTE Spring Conference · 2018",
+        title: "Robot Machine Tool Based Post-Processing for 3D Printing",
+        authors: "**Shim, J.**, Hong, S., Seo, M. S., Kwak, J., & Lee, W.",
+        links: []
+      },
+      {
+        category: "Conference Presentations",
+        period: "KSMTE Spring Conference Special Section · 2018",
+        title: "Control Technique for Tilting Head of Mobile Machine Tool",
+        authors: "**Shim, J.**, Kim, N., Kim, C. J., Ro, S.-K., & Lee, W.",
+        links: []
+      },
+      {
+        category: "Conference Presentations",
+        period: "KSPE Autumn Conference · 2017",
+        title: "5-DOF Robotic Machining System for Complex Shape Machining",
+        authors: "**Shim, J.**, Kim, N., Hong, S., Seo, M. S., Kwak, J., & Lee, W.",
+        links: []
+      },
+      {
+        category: "Conference Presentations",
+        period: "KSPE Spring Conference · 2017",
+        title: "Friction Characteristic of Feed Drive System Operated in Vacuum",
+        authors: "Song, J., **Shim, J.**, Kim, N., Chae, G. B., & Lee, W.",
+        links: []
+      },
+      {
+        category: "Journal Articles",
         period: "Electronics · 2026",
         title: "Dynamical System-Based Fuzzy Adaptive Admittance Control for Uncertain Environments",
         authors: "**Sim, J.**, Kim, Y., Kim, E. C., Song, E., Lee, S., Sim, J., & Choi, H. R.",
@@ -191,6 +270,7 @@ window.cvData = {
         ]
       },
       {
+        category: "Journal Articles",
         period: "IEEE RA-L · 2026",
         title: "Hand-Gesture Based Robot Tracking and Teaching Framework: Demonstration in Surface Polishing Task",
         authors: "Kim, E. C., **Sim, J.**, Song, E., Lee, S. Y., Sim, J. Y., & Choi, H. R.",
@@ -198,6 +278,7 @@ window.cvData = {
         links: [{ label: "Paper", url: "https://doi.org/10.1109/LRA.2026.3666366" }]
       },
       {
+        category: "Journal Articles",
         period: "IEEE RA-P · 2026",
         title: "Toward Reliable Bin-Picking: Collision-Aware Robotic Design and Control Strategy for Heavily Cluttered Environment",
         authors: "Um, S., Son, Y. G., **Shim, J.**, & Choi, H. R.",
@@ -205,6 +286,7 @@ window.cvData = {
         links: [{ label: "Paper", url: "https://ieeexplore.ieee.org/document/11358698" }]
       },
       {
+        category: "Journal Articles",
         period: "Sensors · 2026",
         title: "A Redundant-Sensing-Based Six-Axis Force/Torque Sensor Enabling Compactness and High Sensitivity",
         authors: "Lee, S. Y., Sim, J. Y., Seok, D. Y., Kim, Y. B., **Shim, J.**, Kim, U., & Choi, H. R.",
@@ -212,6 +294,7 @@ window.cvData = {
         links: [{ label: "Paper", url: "https://www.mdpi.com/1424-8220/26/3/871" }]
       },
       {
+        category: "Journal Articles",
         period: "IEEE RA-L · 2025",
         title: "Safety-Critical Reactive Motion Using Constrained Variable Admittance Control With Dual-Type Proximity Sensors",
         authors: "Moon, S. J., Yim, H., Kang, H., **Shim, J. Y.**, Jung, D., & Choi, H. R.",
@@ -219,6 +302,7 @@ window.cvData = {
         links: [{ label: "Paper", url: "https://ieeexplore.ieee.org/document/11081889" }]
       },
       {
+        category: "Journal Articles",
         period: "Sensors · 2025",
         title: "Design Analysis and Isotropic Optimization for Miniature Capacitive Force/Torque Sensor",
         authors: "Lee, S. Y., Sim, J. Y., Kim, Y. B., Seok, D., **Shim, J.**, & Choi, H. R.",
@@ -226,6 +310,7 @@ window.cvData = {
         links: [{ label: "Paper", url: "https://www.mdpi.com/1424-8220/25/3/940" }]
       },
       {
+        category: "Journal Articles",
         period: "IJPEM-GT · 2021",
         title: "Gantry Type Lapping Manipulator Toward Unmanned Lapping Process for a Large Work Surface",
         authors: "Park, S., Koh, D., **Shim, J.**, Kim, J. J., & Lee, S. K.",
@@ -233,6 +318,7 @@ window.cvData = {
         links: [{ label: "Paper", url: "https://link.springer.com/article/10.1007/s40684-020-00274-8" },{ label: "Video", url: "https://www.youtube.com/watch?v=Wt-D9-4ZkpU" }]
       },
       {
+        category: "Journal Articles",
         period: "JMST · 2019",
         title: "Friction Compensation Control of a Feed Drive System Operated in a Vacuum",
         authors: "Song, W., **Shim, J.**, Kim, N., Chae, G. B., & Lee, W.",
@@ -240,6 +326,7 @@ window.cvData = {
         links: [{ label: "Paper", url: "https://link.springer.com/article/10.1007/s12206-019-1028-0" }]
       },
       {
+        category: "Journal Articles",
         period: "KSME-A · 2019",
         title: "Design of a Robot Machining System and Tool Path Generation for Post-Process Machining of 3D Printed Product",
         authors: "**Shim, J.**, Kim, N., Oh, D., Hong, S., & Lee, W.",
@@ -247,6 +334,95 @@ window.cvData = {
         links: [{ label: "Paper", url: "https://doi.org/10.3795/KSME-A.2019.43.5.359" },
                 { label: "Video", url: "https://youtu.be/ZR9_Fk1AiQU" },
                 { label: "PDF", url: "assets/publications/ksme-a_2019_shim/paper/paper.pdf", download: true }]
+      }
+    ]
+  },
+
+  conferences: {
+    kicker: "CONFERENCE ACTIVITY",
+    title: "Conferences",
+    intro: "Selected conference presentations, participation, and presentation materials.",
+    items: [
+      {
+        period: "2026",
+        title: "RL-Based Adaptive Admittance Control via Mass–Damping Modulation in Uncertain Contact Environments",
+        organization: "UR2026",
+        description: "Conference presentation page designed for more information about the UR2026 research talk.",
+        tags: ["Conference", "Presentation", "Reinforcement Learning", "Admittance Control"],
+        links: [{ label: "Presentation Site", url: "https://zigzag-mountain-27e.notion.site/UR2026-391e5051909080b28829eb3ffb66d9ad" },
+                { label: "Video", url: "https://www.youtube.com/watch?v=U51QuE50VPE" }]
+      },
+      {
+        period: "2026",
+        title: "Test and Evaluation Standard for Compliance Control Performance to Ensure the Contact Safety and Performance of Field-Deployable Robotic Systems",
+        organization: "Society for Standards, Certification and Safety",
+        description: "Oral presentation; Excellent Paper Award.",
+        tags: ["Oral Presentation", "Excellent Paper Award", "Compliance Control"],
+        links: []
+      },
+      {
+        period: "2020",
+        title: "Investigation of Optimum Machining Conditions Considering Compliance of Lapping Wheel",
+        organization: "Korean Society for Precision Engineering Combined Conference",
+        description: "Oral presentation; Best Paper Award.",
+        tags: ["Oral Presentation", "Best Paper Award", "Robotic Lapping"],
+        links: [{ label: "Video", url: "https://www.youtube.com/watch?v=_NHwmn5zmzo" }]
+      },
+      {
+        period: "2019",
+        title: "Design and Control of a 5-Axis Manipulator for the Automatic Lapping Process",
+        organization: "ASPEN 2019 · Matsue, Japan",
+        description: "Oral presentation.",
+        tags: ["Oral Presentation", "5-Axis Manipulator", "Lapping"],
+        links: []
+      },
+      {
+        period: "2019",
+        title: "Automatic Lapping System Tool Path Generation Using Direct Scanning and Bi-Cubic Spline",
+        organization: "Korean Society for Precision Engineering Autumn Conference · Changwon",
+        description: "Poster presentation.",
+        tags: ["Poster", "Tool Path", "Lapping"],
+        links: []
+      },
+      {
+        period: "2019",
+        title: "Analysis of a 5-Axis Manipulator for the Finishing Application Considering Robot Dynamic Model",
+        organization: "Korean Society for Precision Engineering Spring Conference · Jeju",
+        description: "Poster presentation.",
+        tags: ["Poster", "Robot Dynamics", "Finishing"],
+        links: []
+      },
+      {
+        period: "2018",
+        title: "Robot Machine Tool Based Post-Processing for 3D Printing",
+        organization: "Korean Society of Manufacturing Technology Engineers Spring Conference · Daejeon",
+        description: "Poster presentation; Excellent Paper Award.",
+        tags: ["Poster", "Excellent Paper Award", "3D Printing"],
+        links: []
+      },
+      {
+        period: "2018",
+        title: "Control Technique for Tilting Head of Mobile Machine Tool",
+        organization: "Korean Society of Manufacturing Technology Engineers Spring Conference Special Section · Daejeon",
+        description: "Oral presentation.",
+        tags: ["Oral Presentation", "Machine Tool", "Control"],
+        links: []
+      },
+      {
+        period: "2017",
+        title: "5-DOF Robotic Machining System for Complex Shape Machining",
+        organization: "Korean Society for Precision Engineering Autumn Conference · Gwangju",
+        description: "Poster presentation.",
+        tags: ["Poster", "Robotic Machining", "5-DOF"],
+        links: []
+      },
+      {
+        period: "2017",
+        title: "Friction Characteristic of Feed Drive System Operated in Vacuum",
+        organization: "Korean Society for Precision Engineering Spring Conference · Jeju",
+        description: "Poster presentation.",
+        tags: ["Poster", "Feed Drive", "Vacuum"],
+        links: []
       }
     ]
   },

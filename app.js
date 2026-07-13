@@ -72,15 +72,38 @@
     <article class="publication">
       ${item.image
         ? `<img src="${escapeHtml(item.image)}" alt="Preview for ${escapeHtml(item.title)}">`
-        : `<div class="publication-image-placeholder" role="img" aria-label="No preview image">No Image</div>`}
+        : `<div class="publication-image-placeholder" role="img" aria-label="No preview image">${item.category === "Conference Presentations" ? "Conference" : "No Image"}</div>`}
       <div>
-        ${item.period ? `<b class="period">${escapeHtml(item.period)}</b>` : ""}
+        <div class="publication-meta">
+          ${item.period ? `<b class="period">${escapeHtml(item.period)}</b>` : ""}
+          ${item.category ? `<span class="category-badge">${escapeHtml(item.category)}</span>` : ""}
+        </div>
         <h3>${escapeHtml(item.title)}</h3>
         ${item.authors ? `<p>${renderBoldText(item.authors)}</p>` : ""}
         ${renderLinks(item.links)}
       </div>
     </article>
   `;
+
+  const renderPublicationsSection = (section) => {
+    const groups = section.items.reduce((result, item) => {
+      const category = item.category || "Publications";
+      result[category] = result[category] || [];
+      result[category].push(item);
+      return result;
+    }, {});
+
+    const preferredOrder = ["Journal Articles", "Conference Presentations"];
+    const orderedCategories = [
+      ...preferredOrder.filter((category) => groups[category]),
+      ...Object.keys(groups).filter((category) => !preferredOrder.includes(category))
+    ];
+
+    return sectionHeading(section) + orderedCategories.map((category) => `
+      <h2 class="publication-group">${escapeHtml(category)}</h2>
+      ${groups[category].map(renderPublication).join("")}
+    `).join("");
+  };
 
   const renderHighlights = () => {
     const section = data.highlights;
@@ -130,6 +153,11 @@
     const container = document.querySelector(`#${name} .content-list`);
     if (!section || !container) return;
 
+    if (name === "publications") {
+      container.innerHTML = renderPublicationsSection(section);
+      return;
+    }
+
     const renderer = name === "publications"
       ? renderPublication
       : name === "research"
@@ -168,7 +196,7 @@
   // Render all content once when the page loads.
   renderAnnouncement();
   renderHighlights();
-  ["education", "experience", "research", "publications", "skills", "awards"].forEach(renderSection);
+  ["education", "experience", "research", "publications", "conferences", "skills", "awards"].forEach(renderSection);
 
   // One delegated handler supports both tabs and links that open another tab.
   document.addEventListener("click", (event) => {

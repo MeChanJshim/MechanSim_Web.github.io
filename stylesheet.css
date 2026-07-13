@@ -194,6 +194,26 @@ button { font: inherit; }
 .publication img { width: 100%; border-radius: 8px; }
 .publication h3 { margin: 5px 0; }
 .publication p { margin: 5px 0; color: var(--muted); }
+.publication-group {
+  margin: 35px 0 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--line);
+  font-size: 25px;
+}
+.publication-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.category-badge {
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  font-size: 11px;
+  font-weight: 700;
+}
 
 /* ---------- Footer ---------- */
 footer {
