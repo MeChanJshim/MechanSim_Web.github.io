@@ -228,7 +228,7 @@ window.cvData = {
   publications: {
     kicker: "RESEARCH OUTPUT",
     title: "Publications",
-    intro: "Journal articles and conference presentations are listed separately below. See Google Scholar for the complete citation record.",
+    intro: "Peer-reviewed journal articles are listed below. See Google Scholar for the complete citation record.",
     introLinks: [
       { label: "Google Scholar", url: "https://scholar.google.co.kr/citations?user=zD0o-50AAAAJ&hl=ko" }
     ],
@@ -239,77 +239,6 @@ window.cvData = {
      * Example: assets/publications/electronics_2026_sim/images/paper-preview.png
      */
     items: [
-      {
-        category: "Conference Presentations",
-        period: "UR2026 · 2026",
-        title: "RL-Based Adaptive Admittance Control via Mass–Damping Modulation in Uncertain Contact Environments",
-        authors: "**Sim, J.**",
-        links: [{ label: "Presentation Site", url: "https://zigzag-mountain-27e.notion.site/UR2026-391e5051909080b28829eb3ffb66d9ad" },
-                { label: "Video", url: "https://www.youtube.com/watch?v=U51QuE50VPE" }]
-      },
-      {
-        category: "Conference Presentations",
-        period: "Society for Standards, Certification and Safety · 2026",
-        title: "Test and Evaluation Standard for Compliance Control Performance to Ensure the Contact Safety and Performance of Field-Deployable Robotic Systems",
-        authors: "**Sim, J.**, Song, E. S., & Choi, H. R.",
-        links: []
-      },
-      {
-        category: "Conference Presentations",
-        period: "KSPE Combined Conference · 2020",
-        title: "Investigation of Optimum Machining Conditions Considering Compliance of Lapping Wheel",
-        authors: "**Shim, J.** & Lee, S. K.",
-        links: [{ label: "Video", url: "https://www.youtube.com/watch?v=_NHwmn5zmzo" }]
-      },
-      {
-        category: "Conference Presentations",
-        period: "ASPEN · 2019",
-        title: "Design and Control of a 5-Axis Manipulator for the Automatic Lapping Process",
-        authors: "**Shim, J.**, Park, S. K., Koh, D. G., Kim, J., & Lee, S. K.",
-        links: []
-      },
-      {
-        category: "Conference Presentations",
-        period: "KSPE Autumn Conference · 2019",
-        title: "Automatic Lapping System Tool Path Generation Using Direct Scanning and Bi-Cubic Spline",
-        authors: "**Shim, J.** & Lee, S. K.",
-        links: []
-      },
-      {
-        category: "Conference Presentations",
-        period: "KSPE Spring Conference · 2019",
-        title: "Analysis of a 5-Axis Manipulator for the Finishing Application Considering Robot Dynamic Model",
-        authors: "**Shim, J.**, Park, S. K., Koh, D. G., & Lee, S. K.",
-        links: []
-      },
-      {
-        category: "Conference Presentations",
-        period: "KSMTE Spring Conference · 2018",
-        title: "Robot Machine Tool Based Post-Processing for 3D Printing",
-        authors: "**Shim, J.**, Hong, S., Seo, M. S., Kwak, J., & Lee, W.",
-        links: []
-      },
-      {
-        category: "Conference Presentations",
-        period: "KSMTE Spring Conference Special Section · 2018",
-        title: "Control Technique for Tilting Head of Mobile Machine Tool",
-        authors: "**Shim, J.**, Kim, N., Kim, C. J., Ro, S.-K., & Lee, W.",
-        links: []
-      },
-      {
-        category: "Conference Presentations",
-        period: "KSPE Autumn Conference · 2017",
-        title: "5-DOF Robotic Machining System for Complex Shape Machining",
-        authors: "**Shim, J.**, Kim, N., Hong, S., Seo, M. S., Kwak, J., & Lee, W.",
-        links: []
-      },
-      {
-        category: "Conference Presentations",
-        period: "KSPE Spring Conference · 2017",
-        title: "Friction Characteristic of Feed Drive System Operated in Vacuum",
-        authors: "Song, J., **Shim, J.**, Kim, N., Chae, G. B., & Lee, W.",
-        links: []
-      },
       {
         category: "Journal Articles",
         period: "Electronics · 2026",
