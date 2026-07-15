@@ -46,14 +46,26 @@
     ${renderLinks(section.introLinks)}
   `;
 
+  const renderOrganizationLogo = (item) => {
+    if (!item.logo) return "";
+
+    const image = `<img src="${escapeHtml(item.logo)}" alt="${escapeHtml(item.logoAlt || "Organization logo")}">`;
+    return item.logoUrl
+      ? `<a class="organization-logo" href="${escapeHtml(item.logoUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Visit ${escapeHtml(item.logoAlt || item.organization || "organization")} website">${image}</a>`
+      : `<div class="organization-logo">${image}</div>`;
+  };
+
   const renderStandardItem = (item) => `
-    <article>
-      ${item.period ? `<b class="period">${escapeHtml(item.period)}</b>` : ""}
-      <h3>${escapeHtml(item.title)}</h3>
-      ${item.organization ? `<p class="organization">${escapeHtml(item.organization)}</p>` : ""}
-      ${item.description ? `<p>${escapeHtml(item.description)}</p>` : ""}
-      ${renderTags(item.tags)}
-      ${renderLinks(item.links)}
+    <article class="${item.logo ? "institution-item" : ""}">
+      ${renderOrganizationLogo(item)}
+      <div class="item-content">
+        ${item.period ? `<b class="period">${escapeHtml(item.period)}</b>` : ""}
+        <h3>${escapeHtml(item.title)}</h3>
+        ${item.organization ? `<p class="organization">${escapeHtml(item.organization)}</p>` : ""}
+        ${item.description ? `<p>${escapeHtml(item.description)}</p>` : ""}
+        ${renderTags(item.tags)}
+        ${renderLinks(item.links)}
+      </div>
     </article>
   `;
 
@@ -205,6 +217,32 @@
 
     if (tabButton) openTab(tabButton.dataset.tab);
     if (goButton) openTab(goButton.dataset.go);
+  });
+
+  const emailDialog = document.querySelector("#email-dialog");
+  const emailTrigger = document.querySelector("#email-trigger");
+  const copyEmailButton = document.querySelector("#copy-email");
+  const copyStatus = document.querySelector("#copy-status");
+
+  emailTrigger.addEventListener("click", () => {
+    copyStatus.textContent = "";
+    emailDialog.showModal();
+  });
+
+  copyEmailButton.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(document.querySelector("#email-address").textContent);
+      copyStatus.textContent = "Email address copied.";
+    } catch {
+      copyStatus.textContent = "Select the address above to copy it.";
+    }
+  });
+
+  emailDialog.addEventListener("click", (event) => {
+    const bounds = emailDialog.getBoundingClientRect();
+    const outside = event.clientX < bounds.left || event.clientX > bounds.right
+      || event.clientY < bounds.top || event.clientY > bounds.bottom;
+    if (outside) emailDialog.close();
   });
 
   const initialTab = location.hash.slice(1);

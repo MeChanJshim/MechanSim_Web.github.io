@@ -71,6 +71,9 @@ window.cvData = {
         title: "Ph.D. in Mechanical Engineering",
         organization: "Sungkyunkwan University",
         description: "Robot force control, reinforcement learning, and variable admittance.",
+        logo: "assets/organizations/skku-logo.png",
+        logoAlt: "Sungkyunkwan University",
+        logoUrl: "https://www.skku.edu/eng/",
         links: [{ label: "Lab", url: "https://mecha.skku.ac.kr/roboticsinnovatory/" }]
       },
       {
@@ -78,6 +81,9 @@ window.cvData = {
         title: "M.S. in Mechanical Engineering",
         organization: "Gwangju Institute of Science and Technology",
         description: "Thesis: Tool-path generation for compliant lapping wheels.",
+        logo: "assets/organizations/gist-logo.png?v=2",
+        logoAlt: "Gwangju Institute of Science and Technology",
+        logoUrl: "https://www.gist.ac.kr/en/",
         links: []
       },
       {
@@ -85,6 +91,9 @@ window.cvData = {
         title: "B.S. in Mechanical Engineering",
         organization: "Chungnam National University",
         description: "",
+        logo: "assets/organizations/cnu-logo.png?v=2",
+        logoAlt: "Chungnam National University",
+        logoUrl: "https://plus.cnu.ac.kr/html/en/",
         links: []
       }
     ]
@@ -99,6 +108,9 @@ window.cvData = {
         title: "Graduate Research Assistant",
         organization: "Robotics Innovatory · Sungkyunkwan University",
         description: "RL force control, fuzzy adaptive admittance, vibration filtering, and sensor calibration.",
+        logo: "assets/organizations/skku-logo.png",
+        logoAlt: "Sungkyunkwan University",
+        logoUrl: "https://mecha.skku.ac.kr/roboticsinnovatory/",
         links: []
       },
       {
@@ -106,14 +118,54 @@ window.cvData = {
         title: "Visiting Researcher",
         organization: "Manipulation and Mobility Systems Group · NIST",
         description: "Force-control adaptation and evaluation standards across environment stiffness.",
+        logo: "assets/organizations/nist-logo.svg",
+        logoAlt: "National Institute of Standards and Technology",
+        logoUrl: "https://www.nist.gov/el/intelligent-systems-division-73500/manipulation-and-mobility-systems-group",
         links: [{ label: "NIST", url: "https://www.nist.gov/" }]
       },
       {
+        period: "2021–2024",
+        title: "Selected Technology Demonstrations",
+        organization: "In collaboration with AIDIN Robotics · Robot World · Smart Factory + Automation World",
+        description: "Collaborated with AIDIN Robotics to demonstrate physical-HRI hand-guiding, collision detection, remote tracking, and force-controlled robotic polishing using collaborative robots and force/torque sensors.",
+        logo: "assets/organizations/aidin-robotics-logo.png",
+        logoAlt: "AIDIN Robotics",
+        logoUrl: "https://www.aidinrobotics.co.kr/en",
+        tags: ["Robot World", "Physical HRI", "Robotic Polishing", "Force Control"],
+        links: [
+          { label: "AIDIN Robotics", url: "https://www.aidinrobotics.co.kr/en" },
+          { label: "AIDIN YouTube", url: "https://www.youtube.com/c/aidinrobotics" }
+        ]
+      },
+      {
         period: "Mar. 2019–Oct. 2020",
-        title: "Graduate Research Assistant",
-        organization: "Gwangju Institute of Science and Technology",
+        title: "Graduate Researcher",
+        organization: "Ultraprecision Machine System Laboratory · GIST",
         description: "Compliant tool paths and five-axis robotic lapping.",
+        logo: "assets/organizations/gist-logo.png?v=2",
+        logoAlt: "Gwangju Institute of Science and Technology",
+        logoUrl: "https://www.gist.ac.kr/en/",
         links: []
+      },
+      {
+        period: "During B.S.",
+        title: "Undergraduate Research Assistant",
+        organization: "Manufacturing System Control Laboratory · Chungnam National University",
+        description: "Planned tool paths and designed and controlled a five-axis manipulator for post-processing additively manufactured parts.",
+        logo: "assets/organizations/cnu-logo.png?v=2",
+        logoAlt: "Chungnam National University",
+        logoUrl: "https://cnumsc.netlify.app/",
+        links: [{ label: "Laboratory Website", url: "https://cnumsc.netlify.app/" }]
+      },
+      {
+        period: "Jan.–Feb. 2018",
+        title: "Research Intern",
+        organization: "Ultra Precision Equipment Laboratory · Korea Institute of Machinery and Materials (KIMM)",
+        description: "Designed and controlled a tilting head for a mobile machine tool.",
+        logo: "assets/organizations/kimm-logo.png",
+        logoAlt: "Korea Institute of Machinery and Materials",
+        logoUrl: "https://www.kimm.re.kr/eng",
+        links: [{ label: "KIMM", url: "https://www.kimm.re.kr/" }]
       }
     ]
   },
