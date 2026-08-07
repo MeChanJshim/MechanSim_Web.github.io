@@ -36,7 +36,7 @@
 
 \begin{center}
   {\fontsize{23}{26}\selectfont\bfseries\sffamily Jaeyun Sim}\\[3pt]
-  {\large Ph.D. Candidate in Mechanical Engineering --- Robotics and Force Control}\\[5pt]
+  {\large Ph.D. Candidate --- Robot Learning and Force-Aware Contact Automation}\\[5pt]
   Sungkyunkwan University, Republic of Korea\\[2pt]
   \href{mailto:wodbs1118@g.skku.edu}{wodbs1118@g.skku.edu}
   \enspace\textbar\enspace
@@ -48,15 +48,16 @@
 \end{center}
 
 \section{Research Profile}
-Ph.D. candidate developing learning-based adaptive force-control methods for robotic contact tasks in uncertain and dynamic environments. Research spans reinforcement learning, variable admittance control, nonlinear and passivity-based control, force/torque sensing, and signal processing. Experienced in real-time implementation and experimental validation on collaborative manipulators. Seeking postdoctoral research opportunities in robot learning, interaction control, and intelligent manufacturing.
+Ph.D. candidate developing full-stack robotic systems for reliable automation of contact-rich tasks across robotic platforms. Research connects task-oriented human teaching, workpiece-referenced pose and force skill representations, force-aware imitation learning, and reinforcement-learning-based adaptive admittance control. Experienced in real-time implementation and experimental validation of robotic polishing, force-guided assembly, and physical human--robot interaction on six-DoF collaborative manipulators.
 
 \section{Research Interests}
-Robot learning for contact-rich manipulation; adaptive force and impedance/admittance control; safe physical human--robot interaction; reinforcement and imitation learning; robotic finishing and intelligent manufacturing; force/torque sensing and calibration.
+Learning from human demonstrations for contact-rich manipulation; cross-platform skill transfer; force-aware imitation and reinforcement learning; adaptive force and impedance/admittance control; safe physical human--robot interaction; robotic finishing and intelligent manufacturing.
 
 \section{Education}
 \datedentry{Ph.D. in Mechanical Engineering}{Expected Feb. 2027}{Sungkyunkwan University, Republic of Korea}
 \begin{itemize}
-  \item Research focus: \textit{G-Force: Generalized Force Control via Environment-Encoder-Driven Reinforcement Learning-Based Variable Admittance Control}.
+  \item Advisor: Professor Hyouk Ryeol Choi.
+  \item Research focus: force-aware learning and adaptive interaction control for transferable contact-rich robot automation.
 \end{itemize}
 
 \datedentry{M.S. in Mechanical Engineering}{Aug. 2020}{Gwangju Institute of Science and Technology (GIST), Republic of Korea}
@@ -75,7 +76,9 @@ Robot learning for contact-rich manipulation; adaptive force and impedance/admit
 
 \datedentry{Graduate Research Assistant}{Dec. 2020--Present}{Robotics Innovatory, Sungkyunkwan University, Republic of Korea}
 \begin{itemize}
-  \item Developing generalized force control using environment-encoder-driven reinforcement learning and variable admittance control.
+  \item Developing an end-to-end pipeline for contact-rich automation: task-oriented teaching, workpiece-referenced pose/force skill encoding, force-aware imitation learning, and adaptive force execution.
+  \item Developed intuitive hand-guiding methods and a portable VR motion-tracker and force/torque-sensor teaching module for acquiring synchronized pose and force demonstrations with reduced operator burden.
+  \item Developing \textit{G-Force}, a reinforcement-learning framework that learns admittance-adaptation vector fields for stable and accurate force rendering across uncertain environments and low-frequency position-controlled manipulators.
   \item Developed dynamical-system-based fuzzy adaptive admittance control with passivity management using an energy tank; implemented on a UR10 manipulator using ROS, C++, Linux, and PREEMPT\_RT.
   \item Developed multi-channel weighted band-stop filtering and energy-tank-based adaptive admittance control; validated on an Indy7 manipulator using ROS, C++, Linux, and Xenomai.
   \item Developed a calibration control system for an ultra-thin torque sensor, combining direct force control, trajectory generation, and neural-network-based calibration.
@@ -110,8 +113,15 @@ Robot learning for contact-rich manipulation; adaptive force and impedance/admit
   \pub{\textbf{Shim, J.}, Kim, N., Oh, D., Hong, S., and Lee, W. (2019). ``Design of a Robot Machining System and Tool Path Generation for Post-Process Machining of 3D Printed Product.'' \textit{Transactions of the Korean Society of Mechanical Engineers A}, 43(5), 359--364.}
 \end{enumerate}
 
+\section{Manuscripts Under Review}
+\begin{enumerate}[leftmargin=1.55em,itemsep=3pt,topsep=2pt]
+  \pub{\textbf{Sim, J.} et al. ``G-Force: Learning Admittance-Adaptation Vector Fields for Generalized Force Control of Low-Frequency Position-Controlled Manipulators.'' \textit{IEEE Robotics and Automation Letters}. Major revision.}
+  \pub{\textbf{Sim, J.} et al. ``Measurement-Conditioned Variable Admittance Control for Stable Physical Human--Robot Interaction Under Joint-Induced Force Disturbances.'' \textit{International Journal of Control, Automation and Systems}. Major revision.}
+\end{enumerate}
+
 \section{Conference Presentations}
 \begin{enumerate}[leftmargin=1.55em,itemsep=3pt,topsep=2pt]
+  \pub{\textbf{Sim, J.}, Song, E., Lee, S., Sim, J. Y., and Choi, H. R. ``RL-Based Adaptive Admittance Control via Mass--Damping Modulation in Uncertain Contact Environments.'' 23rd International Conference on Ubiquitous Robots (UR 2026), Osaka, Japan, 2026. Poster.}
   \pub{\textbf{Shim, J.}, Park, S. K., Koh, D. G., Kim, J., and Lee, S. K. ``Design and Control of a 5-Axis Manipulator for the Automatic Lapping Process.'' ASPEN 2019, Matsue, Japan, 2019. Oral presentation.}
   \pub{\textbf{Sim, J.}, Song, E. S., and Choi, H. R. ``Test and Evaluation Standard for Compliance Control Performance to Ensure the Contact Safety and Performance of Field-Deployable Robotic Systems.'' Society for Standards, Certification and Safety, 2026. Oral presentation; Excellent Paper Award.}
   \pub{\textbf{Shim, J.} and Lee, S. K. ``Investigation of Optimum Machining Conditions Considering Compliance of Lapping Wheel.'' Korean Society for Precision Engineering Combined Conference, 2020. Oral presentation; Best Paper Award.}
@@ -149,13 +159,13 @@ Control & Reinforcement-learning-based force control; admittance/impedance contr
 Learning & Reinforcement learning; force-aware imitation learning; artificial neural networks for force/torque sensor calibration\\
 Signal Processing & Fast Fourier transform; frequency-selective filtering; Kalman filtering\\
 Systems & Linux; PREEMPT\_RT; Xenomai; real-time robotic control\\
-Hardware & UR10/UR10e and Indy7 manipulators; six-axis force/torque sensors; torque sensors; IMUs
+Hardware & UR10/UR10e and Indy7 manipulators; six-axis force/torque sensors; VR motion trackers; torque sensors; IMUs
 \end{tabularx}
 
 \section{Professional Affiliation}
 Student Member, IEEE Robotics and Automation Society.
 
 \vfill
-{\footnotesize\color{muted}Last updated: July 2026.}
+{\footnotesize\color{muted}Last updated: August 2026.}
 
 \end{document}
