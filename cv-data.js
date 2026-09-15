@@ -435,9 +435,9 @@ window.cvData = {
     items: [
       { period: "2026", title: "Excellent Paper Award", organization: "Society for Standards, Certification and Safety", links: [] },
       { period: "2020", title: "Best Paper Award", organization: "Korean Society for Precision Engineering", links: [] },
-      { period: "2018", title: "Excellent Paper Award", organization: "Korean Society of Manufacturing Technology Engineering", links: [] },
+      { period: "2018", title: "Excellent Paper Award", organization: "Korean Society of Manufacturing Technology Engineers", links: [] },
       { period: "2018", title: "Excellent Award", organization: "Industry-Linked X-Corps Contest", links: [] },
-      { period: "2018", title: "Excellent Prize", organization: "CNU Engineering Fair Capstone Design", links: [] }
+      { period: "2018", title: "Excellent Prize", organization: "CNU Engineering Fair Creative Engineering Capstone Design and Graduation Competition", links: [] }
     ]
   }
 };
