@@ -180,10 +180,10 @@ window.cvData = {
       {
         slug: "g-force",
         title: "RAIM-Force",
-        description: "Adaptive force control that accounts for robot control dynamics.",
+        description: "MPC-pretrained reinforcement learning for incremental admittance adaptation under bandwidth-limited position control.",
         tags: ["Reinforcement Learning", "Variable Admittance", "UR10e"],
-        overview: "RAIM-Force combines reinforcement learning with adaptive admittance control while accounting for the dynamic characteristics of robot control systems. The algorithm adapts interaction behavior to achieve stable and accurate force tracking under uncertain contact conditions and has been evaluated on physical robots.",
-        highlights: ["Learning-based adaptation informed by robot control dynamics", "Stable and accurate force tracking under uncertain contact conditions", "Real-time validation on a UR10e robot"],
+        overview: "RAIM-Force: MPC-Pretrained Reinforcement Learning for Incremental Admittance Adaptation under Bandwidth-Limited Position Control. This work uses MPC-pretrained reinforcement learning to adapt admittance incrementally under bandwidth-limited position control, with experimental evaluation of force tracking under uncertain contact conditions on physical robots.",
+        highlights: ["MPC-pretrained reinforcement learning", "Incremental admittance adaptation under bandwidth-limited position control", "Real-time validation on a UR10e robot"],
         links: [{ label: "UR2026 Video", url: "https://www.youtube.com/watch?v=U51QuE50VPE" }, { label: "Research Video", url: "https://www.youtube.com/watch?v=AzlCFdNGAcQ" }]
       },
       {
