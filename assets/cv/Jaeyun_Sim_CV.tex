@@ -36,7 +36,7 @@
 
 \begin{center}
   {\fontsize{23}{26}\selectfont\bfseries\sffamily Jaeyun Sim}\\[3pt]
-  {\large Ph.D. Candidate --- Robot Learning and Force-Aware Contact Automation}\\[5pt]
+  {\large Ph.D. Candidate --- Learning-Based Force Control and Physical Human--Robot Interaction}\\[5pt]
   Sungkyunkwan University, Republic of Korea\\[2pt]
   \href{mailto:wodbs1118@g.skku.edu}{wodbs1118@g.skku.edu}
   \enspace\textbar\enspace
@@ -48,16 +48,16 @@
 \end{center}
 
 \section{Research Profile}
-Ph.D. candidate developing transferable robotic systems for contact-rich automation. Research combines two complementary teaching methods---intuitive hand-guiding and a portable module integrating a VR motion tracker with a force/torque sensor---with workpiece-referenced pose and force skill representations, force-aware imitation learning, and reinforcement-learning-based adaptive admittance control. Experienced in real-time implementation and experimental validation of robotic polishing, force-guided assembly, and physical human--robot interaction.
+My research focuses on learning-based force control that accounts for the dynamic characteristics of robot control systems. I develop algorithms that adapt robot interaction behavior to achieve stable and accurate force tracking under uncertain contact conditions. Building on this foundation, I investigate physical human--robot interaction and am currently collaborating on transferring human polishing skills to robots through imitation learning integrated with force control.
 
 \section{Research Interests}
-Learning from human demonstrations for contact-rich manipulation; cross-platform skill transfer; force-aware imitation and reinforcement learning; adaptive force and impedance/admittance control; safe physical human--robot interaction; robotic finishing and intelligent manufacturing.
+Learning-based force control; robot control dynamics; adaptive admittance control; physical human--robot interaction; polishing skill transfer through imitation learning and force control.
 
 \section{Education}
 \datedentry{Ph.D. in Mechanical Engineering}{Expected Feb. 2027}{Sungkyunkwan University, Republic of Korea}
 \begin{itemize}
   \item Advisor: Professor Hyouk Ryeol Choi.
-  \item Research focus: force-aware learning and adaptive interaction control for transferable contact-rich robot automation.
+  \item Research focus: learning-based force control that accounts for robot control dynamics, with applications to physical human--robot interaction and polishing skill transfer.
 \end{itemize}
 
 \datedentry{M.S. in Mechanical Engineering}{Aug. 2020}{Gwangju Institute of Science and Technology (GIST), Republic of Korea}
@@ -70,14 +70,15 @@ Learning from human demonstrations for contact-rich manipulation; cross-platform
 \section{Research Experience}
 \datedentry{Visiting Researcher}{Jun.--Oct. 2025}{Manipulation and Mobility Systems Group, National Institute of Standards and Technology (NIST), USA}
 \begin{itemize}
+  \item Implemented admittance control on a KUKA iiwa for physical human--robot interaction and hand-guiding.
   \item Investigated reinforcement-learning-based force control for stable adaptation in uncertain environments.
   \item Contributed to performance-evaluation methods for force control across environments with varying stiffness.
 \end{itemize}
 
 \datedentry{Graduate Research Assistant}{Dec. 2020--Present}{Robotics Innovatory, Sungkyunkwan University, Republic of Korea}
 \begin{itemize}
-  \item Developing a transferable contact-rich automation pipeline that combines two complementary teaching methods---intuitive hand-guiding and a portable VR motion-tracker/force-torque-sensor module---with workpiece-referenced pose/force skill encoding and force-aware imitation learning.
-  \item Developing \textit{G-Force}, a reinforcement-learning framework that learns admittance-adaptation vector fields for stable and accurate force rendering across uncertain environments and low-frequency position-controlled manipulators.
+  \item Developed \textit{RAIM-Force}, a reinforcement-learning-based adaptive admittance algorithm that accounts for robot control dynamics; experimentally evaluated force tracking under uncertain contact conditions on physical robots.
+  \item Currently collaborating with a lab colleague on polishing skill transfer through force-aware imitation learning, using RAIM-Force to combine demonstrated motion and force behaviors with adaptive contact control.
   \item Developed dynamical-system-based fuzzy adaptive admittance control with passivity management using an energy tank; implemented on a UR10 manipulator using ROS, C++, Linux, and PREEMPT\_RT.
   \item Developed multi-channel weighted band-stop filtering to counteract disturbances induced by robot dynamics, maintaining low operator effort and stable interaction during hand-guiding; validated on an Indy7 manipulator using ROS, C++, Linux, and Xenomai.
 \end{itemize}
@@ -158,7 +159,7 @@ Control & Reinforcement-learning-based force control; admittance/impedance contr
 Learning & Reinforcement learning; force-aware imitation learning; artificial neural networks for force/torque sensor calibration\\
 Signal Processing & Fast Fourier transform; frequency-selective filtering; Kalman filtering\\
 Systems & Linux; PREEMPT\_RT; Xenomai; real-time robotic control\\
-Hardware & UR10/UR10e and Indy7 manipulators; six-axis force/torque sensors; VR motion trackers; torque sensors; IMUs
+Hardware & KUKA iiwa, UR10/UR10e, and Indy7 manipulators; six-axis force/torque sensors; VR motion trackers; torque sensors; IMUs
 \end{tabularx}
 
 \section{Professional Affiliation}

@@ -21,7 +21,7 @@ window.cvData = {
   highlights: {
     kicker: "START HERE",
     title: "Research at a glance",
-    intro: "I build robots that maintain stable contact even when the environment is uncertain.",
+    intro: "My research focuses on learning-based force control that accounts for the dynamic characteristics of robot control systems. I develop algorithms that adapt robot interaction behavior to achieve stable and accurate force tracking under uncertain contact conditions. Building on this foundation, I investigate physical human–robot interaction and am currently collaborating on transferring human polishing skills to robots through imitation learning integrated with force control.",
 
     // Add a YouTube or other video URL here when it is ready.
     featuredVideo: {
@@ -34,15 +34,15 @@ window.cvData = {
 
     focusCards: [
       {
-        label: "CONFERENCE",
-        title: "UR2026",
-        description: "RL-based adaptive admittance control via mass–damping modulation.",
-        links: [{ label: "View", tab: "conferences" }]
+        label: "ONGOING RESEARCH",
+        title: "Polishing Skill Transfer",
+        description: "Ongoing collaboration combining imitation learning with adaptive force control.",
+        links: [{ label: "Explore", tab: "research" }]
       },
       {
         label: "CURRENT FOCUS",
-        title: "G-Force",
-        description: "Environment-encoder-driven RL and variable admittance control.",
+        title: "RAIM-Force",
+        description: "Reinforcement learning for force control informed by robot control dynamics.",
         links: [{ label: "Explore", tab: "research" }]
       },
       {
@@ -70,7 +70,7 @@ window.cvData = {
         period: "2021–2027 (Expected)",
         title: "Ph.D. in Mechanical Engineering",
         organization: "Sungkyunkwan University",
-        description: "Robot force control, reinforcement learning, and variable admittance.",
+        description: "Learning-based force control informed by robot control dynamics, with applications to physical HRI and polishing skill transfer.",
         logo: "assets/organizations/skku-logo.png",
         logoAlt: "Sungkyunkwan University",
         logoUrl: "https://www.skku.edu/eng/",
@@ -107,7 +107,7 @@ window.cvData = {
         period: "Dec. 2020–Present",
         title: "Graduate Research Assistant",
         organization: "Robotics Innovatory · Sungkyunkwan University",
-        description: "RL force control, fuzzy adaptive admittance, vibration filtering, and sensor calibration.",
+        description: "Developed RAIM-Force for reinforcement-learning-based adaptive force control. Research also covers stable physical human–robot interaction; current collaboration extends this work to polishing skill transfer through imitation learning integrated with force control.",
         logo: "assets/organizations/skku-logo.png",
         logoAlt: "Sungkyunkwan University",
         logoUrl: "https://mecha.skku.ac.kr/roboticsinnovatory/",
@@ -117,7 +117,7 @@ window.cvData = {
         period: "Jun.–Oct. 2025",
         title: "Visiting Researcher",
         organization: "Manipulation and Mobility Systems Group · NIST",
-        description: "Force-control adaptation and evaluation standards across environment stiffness.",
+        description: "Implemented admittance control on a KUKA iiwa for physical human–robot interaction and hand-guiding. Investigated force-control adaptation and performance evaluation across environments with varying stiffness.",
         logo: "assets/organizations/nist-logo.svg",
         logoAlt: "National Institute of Standards and Technology",
         logoUrl: "https://www.nist.gov/el/intelligent-systems-division-73500/manipulation-and-mobility-systems-group",
@@ -173,18 +173,27 @@ window.cvData = {
   research: {
     kicker: "SELECTED PROJECTS",
     title: "Research",
-    intro: "Force-control theory translated into real-time physical robot systems.",
+    intro: "Learning-based force control informed by robot control dynamics forms the foundation of my work. I apply this foundation to physical human–robot interaction and am extending it to polishing skill transfer through imitation learning.",
 
     // Copy one project object to add a project. tags and links are optional.
     items: [
       {
         slug: "g-force",
-        title: "G-Force",
-        description: "Environment-encoder-driven RL variable admittance control.",
+        title: "RAIM-Force",
+        description: "Adaptive force control that accounts for robot control dynamics.",
         tags: ["Reinforcement Learning", "Variable Admittance", "UR10e"],
-        overview: "G-Force studies how a robot can recognize changes in contact conditions and adapt its force-control behavior online. An environment encoder and reinforcement learning are combined with variable admittance control for robust physical interaction.",
-        highlights: ["Online adaptation to uncertain environment dynamics", "Learning-based tuning of variable admittance behavior", "Real-time validation on a UR10e robot"],
+        overview: "RAIM-Force combines reinforcement learning with adaptive admittance control while accounting for the dynamic characteristics of robot control systems. The algorithm adapts interaction behavior to achieve stable and accurate force tracking under uncertain contact conditions and has been evaluated on physical robots.",
+        highlights: ["Learning-based adaptation informed by robot control dynamics", "Stable and accurate force tracking under uncertain contact conditions", "Real-time validation on a UR10e robot"],
         links: [{ label: "UR2026 Video", url: "https://www.youtube.com/watch?v=U51QuE50VPE" }, { label: "Research Video", url: "https://www.youtube.com/watch?v=AzlCFdNGAcQ" }]
+      },
+      {
+        slug: "polishing-skill-transfer",
+        title: "Polishing Skill Transfer",
+        description: "Ongoing work combining imitation learning with adaptive force control.",
+        tags: ["Ongoing Collaboration", "Imitation Learning", "Robotic Polishing"],
+        overview: "Building on RAIM-Force, I am collaborating with a lab colleague to transfer human polishing skills to robots through force-aware imitation learning. This ongoing work combines demonstrated motion and force behaviors with adaptive contact control.",
+        highlights: ["Learning motion and force behaviors from human demonstrations", "Integrating imitation learning with RAIM-Force", "Ongoing collaborative development for robotic polishing"],
+        links: []
       },
       {
         slug: "fuzzy-adaptive-control",
@@ -416,7 +425,7 @@ window.cvData = {
       { title: "Control", tags: ["Admittance", "Impedance", "Passivity", "Fuzzy", "MPC"] },
       { title: "Learning", tags: ["Reinforcement Learning", "Imitation Learning", "ANN"] },
       { title: "Simulation", tags: ["Simulink", "Gazebo", "Isaac Sim"] },
-      { title: "Hardware", tags: ["F/T Sensor", "IMU", "UR10/e", "Indy7"] }
+      { title: "Hardware", tags: ["F/T Sensor", "IMU", "KUKA iiwa", "UR10/e", "Indy7"] }
     ]
   },
 
