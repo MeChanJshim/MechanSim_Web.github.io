@@ -424,7 +424,7 @@ window.cvData = {
       { title: "Programming", tags: ["C++", "Python", "MATLAB", "ROS 2"] },
       { title: "Control", tags: ["Admittance", "Impedance", "Passivity", "Fuzzy", "MPC"] },
       { title: "Learning", tags: ["Reinforcement Learning", "Imitation Learning", "ANN"] },
-      { title: "Simulation", tags: ["Simulink", "Gazebo", "Isaac Sim"] },
+      { title: "Simulation", tags: ["MuJoCo", "Isaac Sim"] },
       { title: "Hardware", tags: ["F/T Sensor", "IMU", "KUKA iiwa", "UR10/e", "Indy7"] }
     ]
   },
