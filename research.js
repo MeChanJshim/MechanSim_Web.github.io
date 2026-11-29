@@ -28,7 +28,7 @@
     <section class="detail-section">
       <h2>Related materials</h2>
       ${(project.links || []).length
-        ? `<div class="material-list">${project.links.map((link) => `<a href="${escapeHtml(link.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(link.label)} ↗</a>`).join("")}</div>`
+        ? `<div class="material-list">${project.links.map((link) => `<a href="${escapeHtml(link.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(link.label)}</a>`).join("")}</div>`
         : `<p class="empty-material">Related publications, videos, and project files will be added here.</p>`}
     </section>`;
 })();

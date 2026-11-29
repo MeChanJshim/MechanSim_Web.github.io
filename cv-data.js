@@ -21,6 +21,10 @@ window.cvData = {
   highlights: {
     kicker: "START HERE",
     title: "Research at a glance",
+    introParagraphs: [
+      "I work on learning-based force control for robots, with a focus on stable and accurate interaction under uncertain contact conditions.",
+      "My research connects robot control dynamics with physical human–robot interaction. I am currently extending this work to polishing skill transfer through force-aware imitation learning."
+    ],
     intro: "My research focuses on learning-based force control that accounts for the dynamic characteristics of robot control systems. I develop algorithms that adapt robot interaction behavior to achieve stable and accurate force tracking under uncertain contact conditions. Building on this foundation, I investigate physical human–robot interaction and am currently collaborating on transferring human polishing skills to robots through imitation learning integrated with force control.",
 
     // Add a YouTube or other video URL here when it is ready.
@@ -256,7 +260,7 @@ window.cvData = {
         title: "Measurement-Conditioned Variable Admittance Control for Physical Human–Robot Interaction Under Joint-Induced Force Disturbances",
         authors: "**Sim, J.**, Kim, Y., Kim, E.-C., Lee, S. Y., Sim, J. Y., & Choi, H. R.",
         image: "assets/publications/ijcas_2026_sim/images/paper-preview.png",
-        imageAlt: "Six-axis robot with an interaction handle and wrist force/torque sensor used in human-guided teaching experiments",
+        imageAlt: "A researcher holding the robot's polishing teaching handle during a physical human–robot interaction experiment",
         links: [{ label: "DOI", url: "https://doi.org/10.1007/s12555-026-00283-4" }, { label: "Video", url: "https://www.youtube.com/watch?v=02RSvtKkkVw" }]
       },
       {
@@ -346,6 +350,11 @@ window.cvData = {
     items: [
       {
         period: "KOROS 1218:2026 · Established",
+        originalTitle: "로봇 시스템의 공구 자세 정렬과 접촉력 제어 성능 시험 방법",
+        standardNumber: "KOROS 1218:2026",
+        proposer: "Jaeyun Sim",
+        committee: "SC 8",
+        projectNumber: "2025-18",
         title: "Test Methods for Tool Orientation Alignment and Contact Force Control Performance of Robotic Systems",
         organization: "KOROS Forum Standard · SC 8",
         description: "로봇 시스템의 공구 자세 정렬과 접촉력 제어 성능 시험 방법. Proposer: Jaeyun Sim. Standardization project: 2025-18.",

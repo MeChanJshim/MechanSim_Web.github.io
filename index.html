@@ -3,92 +3,70 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Jaeyun Sim - learning-based force control informed by robot control dynamics, physical human-robot interaction, and polishing skill transfer.">
+  <meta name="description" content="Jaeyun Sim — research on learning-based force control, physical human–robot interaction, and robotic polishing.">
   <title>Jaeyun Sim | Robotics Researcher</title>
-  <link rel="stylesheet" href="stylesheet.css">
+  <link rel="preload" href="assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="stylesheet.css?v=20261129-redesign">
 </head>
 <body>
   <main class="site">
-    <!-- Profile data is kept here because this block has a unique layout. -->
-    <header class="hero">
-      <div>
-        <p class="kicker">LEARNING-BASED FORCE CONTROL · PHYSICAL HRI</p>
-        <h1>Jaeyun Sim</h1>
-        <h2>Ph.D. Candidate in Mechanical Engineering</h2>
-        <p>
-          Researcher at
-          <a href="https://mecha.skku.ac.kr/roboticsinnovatory/">Robotics Innovatory, Sungkyunkwan University</a>,
-          developing learning-based force control that accounts for robot control dynamics.
-        </p>
-        <div class="links contact-links" aria-label="Contact and profile links">
-          <button type="button" id="email-trigger" aria-label="Show email address" title="Email">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3V5Zm2 2v.5l7 5.25 7-5.25V7H5Zm14 10V10l-7 5.25L5 10v7h14Z"/></svg>
-          </button>
-          <a href="assets/cv/Jaeyun_Sim_CV.pdf" aria-label="Full CV" title="Full CV">
-            <span class="cv-icon" aria-hidden="true">CV</span>
-          </a>
-          <a href="https://scholar.google.co.kr/citations?user=zD0o-50AAAAJ&amp;hl=ko" aria-label="Google Scholar" title="Google Scholar">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 10 5-10 5L2 8l10-5Zm-6 8.4 6 3 6-3V17c-1.7 1.4-3.7 2-6 2s-4.3-.6-6-2v-5.6Zm14-.9 2-1v7h-2v-6Z"/></svg>
-          </a>
-          <a href="https://github.com/MeChanJshim" aria-label="GitHub" title="GitHub">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.87c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.58 9.58 0 0 1 12 6.82c.85 0 1.7.11 2.5.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.86v2.76c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
-          </a>
-          <a href="https://www.linkedin.com/in/jaeyun-sim-576928218" aria-label="LinkedIn" title="LinkedIn">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 7.7A2.2 2.2 0 1 1 5.2 3a2.2 2.2 0 0 1 0 4.7ZM3.3 9h3.8v12H3.3V9Zm6 0h3.6v1.6h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-3.8v-5.7c0-1.4 0-3.1-1.9-3.1s-2.2 1.5-2.2 3V21H9.3V9Z"/></svg>
-          </a>
-          <a href="https://www.youtube.com/@Control_Engineer-JaySim" aria-label="YouTube" title="YouTube">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12c0-2.1-.2-3.6-.4-4.4a2.8 2.8 0 0 0-2-2C18.1 5.2 12 5.2 12 5.2s-6.1 0-7.6.4a2.8 2.8 0 0 0-2 2C2.2 8.4 2 9.9 2 12s.2 3.6.4 4.4a2.8 2.8 0 0 0 2 2c1.5.4 7.6.4 7.6.4s6.1 0 7.6-.4a2.8 2.8 0 0 0 2-2c.2-.8.4-2.3.4-4.4Zm-12 3.2V8.8l5.5 3.2-5.5 3.2Z"/></svg>
-          </a>
-        </div>
+    <div class="site-layout">
+      <aside class="sidebar">
+        <header class="profile">
+          <img class="profile-image" src="assets/profile/images/JaeyoonShim.jpg" alt="Jaeyun Sim" width="112" height="112">
+          <div class="profile-info">
+            <h1 class="profile-name">Jaeyun Sim</h1>
+            <p class="profile-role">Ph.D. Candidate<br>Mechanical Engineering</p>
+            <p class="profile-affiliation"><a href="https://mecha.skku.ac.kr/roboticsinnovatory/" target="_blank" rel="noopener noreferrer">Robotics Innovatory</a><br>Sungkyunkwan University</p>
+            <div class="contact-links" aria-label="Contact and profile links">
+              <button type="button" id="email-trigger" aria-label="Show email address">Email</button>
+              <a href="assets/cv/Jaeyun_Sim_CV.pdf" target="_blank" rel="noopener noreferrer" aria-label="Full CV">CV</a>
+              <a href="https://scholar.google.co.kr/citations?user=zD0o-50AAAAJ&amp;hl=ko" target="_blank" rel="noopener noreferrer">Scholar</a>
+              <a href="https://github.com/MeChanJshim" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="https://www.linkedin.com/in/jaeyun-sim-576928218" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://www.youtube.com/@Control_Engineer-JaySim" target="_blank" rel="noopener noreferrer">YouTube</a>
+            </div>
+          </div>
+        </header>
+        <nav class="section-nav" aria-label="Homepage sections">
+          <button type="button" id="nav-highlights" data-tab="highlights" aria-controls="highlights" aria-current="page">Overview</button>
+          <button type="button" id="nav-research" data-tab="research" aria-controls="research" aria-current="false">Research</button>
+          <details class="achievement-group" open>
+            <summary>Achievements</summary>
+            <div class="achievement-nav" role="group" aria-label="Achievements">
+              <button type="button" id="nav-publications" data-tab="publications" aria-controls="publications" aria-current="false">Publications</button>
+              <button type="button" id="nav-conferences" data-tab="conferences" aria-controls="conferences" aria-current="false">Conferences</button>
+              <button type="button" id="nav-standards" data-tab="standards" aria-controls="standards" aria-current="false">Standards</button>
+              <button type="button" id="nav-awards" data-tab="awards" aria-controls="awards" aria-current="false">Awards</button>
+            </div>
+          </details>
+          <button type="button" id="nav-experience" data-tab="experience" aria-controls="experience" aria-current="false">Experience</button>
+          <button type="button" id="nav-education" data-tab="education" aria-controls="education" aria-current="false">Education</button>
+          <button type="button" id="nav-skills" data-tab="skills" aria-controls="skills" aria-current="false">Skills</button>
+        </nav>
+      </aside>
+      <div class="panels">
+        <section id="highlights" role="region" aria-labelledby="nav-highlights"><div class="content-list"></div></section>
+        <section id="research" role="region" aria-labelledby="nav-research" hidden><div class="content-list"></div></section>
+        <section id="publications" role="region" aria-labelledby="nav-publications" hidden><div class="content-list"></div></section>
+        <section id="conferences" role="region" aria-labelledby="nav-conferences" hidden><div class="content-list"></div></section>
+        <section id="standards" role="region" aria-labelledby="nav-standards" hidden><div class="content-list"></div></section>
+        <section id="awards" role="region" aria-labelledby="nav-awards" hidden><div class="content-list"></div></section>
+        <section id="experience" role="region" aria-labelledby="nav-experience" hidden><div class="content-list"></div></section>
+        <section id="education" role="region" aria-labelledby="nav-education" hidden><div class="content-list"></div></section>
+        <section id="skills" role="region" aria-labelledby="nav-skills" hidden><div class="content-list"></div></section>
       </div>
-      <img src="assets/profile/images/JaeyoonShim.jpg" alt="Jaeyun Sim">
-    </header>
-
-    <dialog id="email-dialog" class="email-dialog" aria-labelledby="email-dialog-title">
-      <form method="dialog">
-        <button class="dialog-close" type="submit" aria-label="Close email dialog">×</button>
-      </form>
-      <p class="kicker">CONTACT</p>
-      <h2 id="email-dialog-title">Email</h2>
-      <p class="email-address" id="email-address">wodbs02221@gmail.com</p>
-      <button class="copy-email" id="copy-email" type="button">Copy email</button>
-      <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
-    </dialog>
-
-    <!-- Announcement text and its destination are defined in cv-data.js. -->
-    <aside id="announcement" class="notice" aria-label="Latest announcement"></aside>
-
-    <!-- Add or reorder tabs here. The data-tab value must match a section id and cvData key. -->
-    <nav class="tabs" role="tablist" aria-label="CV sections">
-      <button class="active" data-tab="highlights">Highlights</button>
-      <button data-tab="education">Education</button>
-      <button data-tab="experience">Experience</button>
-      <button data-tab="research">Research</button>
-      <button data-tab="publications">Publications</button>
-      <button data-tab="standards">Standards</button>
-      <button data-tab="conferences">Conferences</button>
-      <button data-tab="skills">Skills</button>
-      <button data-tab="awards">Awards</button>
-    </nav>
-
-    <!-- app.js fills each .content-list from cv-data.js. -->
-    <div class="panels">
-      <section id="highlights"><div class="content-list"></div></section>
-      <section id="education" hidden><div class="content-list"></div></section>
-      <section id="experience" hidden><div class="content-list"></div></section>
-      <section id="research" hidden><div class="content-list cards"></div></section>
-      <section id="publications" hidden><div class="content-list"></div></section>
-      <section id="standards" hidden><div class="content-list"></div></section>
-      <section id="conferences" hidden><div class="content-list cards"></div></section>
-      <section id="skills" hidden><div class="content-list cards"></div></section>
-      <section id="awards" hidden><div class="content-list"></div></section>
     </div>
-
-    <footer><span>Jaeyun Sim · Robotics Researcher</span><span>Updated 2026</span></footer>
+    <footer class="site-footer"><span>Jaeyun Sim · Robotics Researcher</span><span>Updated November 2026</span></footer>
   </main>
-
-  <!-- Load data first, then the renderer. -->
-  <script src="cv-data.js"></script>
-  <script src="app.js"></script>
+  <dialog id="email-dialog" class="email-dialog" aria-labelledby="email-dialog-title">
+    <form method="dialog"><button class="dialog-close" type="submit" aria-label="Close email dialog">×</button></form>
+    <h2 id="email-dialog-title">Email</h2>
+    <p class="email-address" id="email-address">wodbs02221@gmail.com</p>
+    <button class="copy-email" id="copy-email" type="button">Copy email</button>
+    <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+  </dialog>
+  <script src="cv-data.js?v=20261129-redesign"></script>
+  <script src="app.js?v=20261129-redesign"></script>
 </body>
 </html>
