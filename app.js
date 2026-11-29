@@ -83,7 +83,7 @@
   const renderPublication = (item) => `
     <article class="publication">
       ${item.image
-        ? `<img src="${escapeHtml(item.image)}" alt="Preview for ${escapeHtml(item.title)}">`
+        ? `<img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.imageAlt || `Preview for ${item.title}`)}">`
         : `<div class="publication-image-placeholder" role="img" aria-label="No preview image">${item.category === "Conference Presentations" ? "Conference" : "No Image"}</div>`}
       <div>
         <div class="publication-meta">
@@ -155,7 +155,9 @@
       </div>
       <h2 class="subheading">Latest news</h2>
       <ul class="news">
-        ${section.news.map((item) => `<li><b>${escapeHtml(item.date)}</b><span>${escapeHtml(item.title)}</span></li>`).join("")}
+        ${section.news.map((item) => `<li><b>${escapeHtml(item.date)}</b>${item.tab
+          ? `<button type="button" class="news-link" data-go="${escapeHtml(item.tab)}">${escapeHtml(item.title)}</button>`
+          : `<span>${escapeHtml(item.title)}</span>`}</li>`).join("")}
       </ul>
     `;
   };
@@ -208,7 +210,7 @@
   // Render all content once when the page loads.
   renderAnnouncement();
   renderHighlights();
-  ["education", "experience", "research", "publications", "conferences", "skills", "awards"].forEach(renderSection);
+  ["education", "experience", "research", "publications", "standards", "conferences", "skills", "awards"].forEach(renderSection);
 
   // One delegated handler supports both tabs and links that open another tab.
   document.addEventListener("click", (event) => {

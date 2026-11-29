@@ -245,7 +245,10 @@ button { font: inherit; }
   padding: 11px;
   border-top: 1px solid var(--line);
 }
-.news b { width: 60px; color: var(--accent); }
+.news b { flex: 0 0 60px; color: var(--accent); }
+.site .news-link { padding: 0; text-align: left; font-weight: 400; }
+.news-link:hover { text-decoration: underline; }
+.news-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 
 /* ---------- Reusable cards and tags ---------- */
 .cards {

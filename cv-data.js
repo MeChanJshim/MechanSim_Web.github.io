@@ -14,8 +14,8 @@
 window.cvData = {
   announcement: {
     label: "NEW",
-    text: "UR2026 presentation materials are now available.",
-    tab: "conferences"
+    text: "IJCAS paper accepted; KOROS 1218:2026 standard established.",
+    tab: "highlights"
   },
 
   highlights: {
@@ -25,10 +25,10 @@ window.cvData = {
 
     // Add a YouTube or other video URL here when it is ready.
     featuredVideo: {
-      label: "FEATURED CONFERENCE VIDEO",
-      title: "UR2026 · RL-Based Adaptive Admittance Control",
-      description: "Mass–damping modulation for uncertain contact environments",
-      url: "https://www.youtube.com/watch?v=U51QuE50VPE",
+      label: "FEATURED RESEARCH VIDEO",
+      title: "IJCAS 2026 · Measurement-Conditioned Admittance Control",
+      description: "Weighted multi-channel filtering for physical human–robot interaction",
+      url: "https://www.youtube.com/watch?v=02RSvtKkkVw",
       buttonLabel: "Watch video"
     },
 
@@ -55,6 +55,8 @@ window.cvData = {
 
     // Copy one object below to add a new notification.
     news: [
+      { date: "2026", title: "KOROS 1218:2026 established: test methods for tool orientation alignment and contact force control performance of robotic systems", tab: "standards" },
+      { date: "2026.10", title: "Measurement-conditioned variable admittance control paper accepted to IJCAS on October 23", tab: "publications" },
       { date: "2026", title: "Presented RL-based adaptive admittance control research at UR2026" },
       { date: "2026", title: "Excellent Paper Award" },
       { date: "2026", title: "Adaptive admittance-control paper published in Electronics" },
@@ -206,12 +208,12 @@ window.cvData = {
       },
       {
         slug: "vibration-suppression",
-        title: "Vibration Suppression",
-        description: "Multi-channel filtering with online frequency analysis.",
-        tags: ["FFT", "Filtering", "Indy7"],
-        overview: "This research investigates vibration suppression during robot contact tasks. Online frequency analysis identifies dominant vibration components, and multi-channel filtering reduces their influence on force feedback and motion.",
-        highlights: ["Online FFT-based frequency analysis", "Multi-channel signal filtering", "Experimental implementation with an Indy7 robot"],
-        links: []
+        title: "Measurement-Conditioned Admittance Control",
+        description: "Weighted multi-channel filtering for physical human–robot interaction.",
+        tags: ["Variable Admittance", "Band-Stop Filtering", "Physical HRI"],
+        overview: "This work conditions wrist force/torque measurements using a velocity-indexed, weighted multi-channel band-stop filter. By adjusting rejection depth to the measured wrench, it attenuates joint-induced disturbances while limiting the removal of task-related force content. The method was evaluated in human-guided path-teaching experiments and accepted to IJCAS in October 2026.",
+        highlights: ["Velocity-indexed band selection with wrench-dependent rejection depth", "Parallel filter bank without state resets", "Experimental evaluation of rotational resistance and path consistency"],
+        links: [{ label: "DOI", url: "https://doi.org/10.1007/s12555-026-00283-4" }, { label: "Video", url: "https://www.youtube.com/watch?v=02RSvtKkkVw" }]
       },
       {
         slug: "ft-sensor-calibration",
@@ -237,7 +239,7 @@ window.cvData = {
   publications: {
     kicker: "RESEARCH OUTPUT",
     title: "Publications",
-    intro: "Peer-reviewed journal articles are listed below. See Google Scholar for the complete citation record.",
+    intro: "Peer-reviewed journal articles, including accepted manuscripts, are listed below. See Google Scholar for the complete citation record.",
     introLinks: [
       { label: "Google Scholar", url: "https://scholar.google.co.kr/citations?user=zD0o-50AAAAJ&hl=ko" }
     ],
@@ -248,6 +250,15 @@ window.cvData = {
      * Example: assets/publications/electronics_2026_sim/images/paper-preview.png
      */
     items: [
+      {
+        category: "Journal Articles",
+        period: "IJCAS · 2026 · Accepted",
+        title: "Measurement-Conditioned Variable Admittance Control for Physical Human–Robot Interaction Under Joint-Induced Force Disturbances",
+        authors: "**Sim, J.**, Kim, Y., Kim, E.-C., Lee, S. Y., Sim, J. Y., & Choi, H. R.",
+        image: "assets/publications/ijcas_2026_sim/images/paper-preview.png",
+        imageAlt: "Six-axis robot with an interaction handle and wrist force/torque sensor used in human-guided teaching experiments",
+        links: [{ label: "DOI", url: "https://doi.org/10.1007/s12555-026-00283-4" }, { label: "Video", url: "https://www.youtube.com/watch?v=02RSvtKkkVw" }]
+      },
       {
         category: "Journal Articles",
         period: "Electronics · 2026",
@@ -324,6 +335,22 @@ window.cvData = {
         links: [{ label: "Paper", url: "https://doi.org/10.3795/KSME-A.2019.43.5.359" },
                 { label: "Video", url: "https://youtu.be/ZR9_Fk1AiQU" },
                 { label: "PDF", url: "assets/publications/ksme-a_2019_shim/paper/paper.pdf", download: true }]
+      }
+    ]
+  },
+
+  standards: {
+    kicker: "STANDARDIZATION",
+    title: "Standards",
+    intro: "Contributions to robot performance evaluation and standardization.",
+    items: [
+      {
+        period: "KOROS 1218:2026 · Established",
+        title: "Test Methods for Tool Orientation Alignment and Contact Force Control Performance of Robotic Systems",
+        organization: "KOROS Forum Standard · SC 8",
+        description: "로봇 시스템의 공구 자세 정렬과 접촉력 제어 성능 시험 방법. Proposer: Jaeyun Sim. Standardization project: 2025-18.",
+        tags: ["Standard Proposer", "Tool Alignment", "Force Control", "Performance Evaluation"],
+        links: []
       }
     ]
   },
