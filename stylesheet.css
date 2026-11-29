@@ -113,9 +113,15 @@ strong, b { font-weight: 600; }
 .period { display: block; margin-bottom: 6px; color: var(--muted); font-size: 14px; font-weight: 400; }
 .content-list article .period { margin-top: 0; color: var(--muted); }
 .content-list article .organization { margin-top: 5px; color: var(--muted); font-size: 14px; }
-.institution-item { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 22px; align-items: start; }
-.organization-logo { display: block; width: 160px; margin-top: 3px; }
-.organization-logo img { display: block; width: 100%; height: auto; max-height: 88px; object-fit: contain; object-position: left center; }
+.institution-item { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 16px; align-items: start; }
+.institution-item.institution-no-logo { grid-template-columns: minmax(0, 1fr); }
+.organization-logo { display: flex; align-items: center; justify-content: center; width: 64px; height: 64px; margin-top: 1px; border-radius: 6px; overflow: hidden; }
+.organization-logo img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.organization-logo.logo-padded img { transform: scale(1.7); }
+.institution-item .institution-subtitle { margin-top: 3px; color: var(--body); font-size: 15px; line-height: 1.5; }
+.content-list .institution-item .period { margin-top: 3px; margin-bottom: 0; }
+.institution-description { margin-top: 12px; }
+.institution-description > p:first-child { margin-top: 0; }
 .tags { display: flex; flex-wrap: wrap; margin-top: 11px; color: var(--muted); font-size: 14px; }
 .tags span + span::before { content: '·'; display: inline-block; margin: 0 8px; }
 .item-links { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 11px; font-size: 14px; }
@@ -193,9 +199,6 @@ strong, b { font-weight: 600; }
   .profile { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 19px; }
   .profile-image { width: 76px; height: 76px; margin-bottom: 0; }
   .profile-info h1 { font-size: 24px; }
-  .institution-item { grid-template-columns: minmax(0, 1fr); gap: 16px; }
-  .organization-logo { width: 160px; }
-  .organization-logo img { max-height: 80px; }
   .profile-role { margin-top: 6px; }
   .profile-affiliation { margin-top: 5px; }
   .contact-links { margin-top: 9px; }

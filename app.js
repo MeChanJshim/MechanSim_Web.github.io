@@ -26,8 +26,8 @@
     if (!item.logo) return '';
     const img = `<img src="${escapeHtml(item.logo)}" alt="${escapeHtml(item.logoAlt || item.organization || 'Organization')}" loading="lazy">`;
     return item.logoUrl
-      ? `<a class="organization-logo" href="${escapeHtml(item.logoUrl)}" target="_blank" rel="noopener noreferrer">${img}</a>`
-      : `<div class="organization-logo">${img}</div>`;
+      ? `<a class="organization-logo${item.logoPadded ? ' logo-padded' : ''}" href="${escapeHtml(item.logoUrl)}" target="_blank" rel="noopener noreferrer">${img}</a>`
+      : `<div class="organization-logo${item.logoPadded ? ' logo-padded' : ''}">${img}</div>`;
   };
   const renderItem = item => `
     <article${item.logo ? ' class="institution-item"' : ''}>
@@ -40,6 +40,23 @@
         ${renderTags(item.tags)}${renderLinks(item.links)}
       </div>
     </article>`;
+  const renderInstitution = (item, sectionName) => {
+    const education = sectionName === 'education';
+    return `<article class="institution-item${item.logo ? '' : ' institution-no-logo'}">
+      ${renderOrganizationLogo(item)}
+      <div class="item-content">
+        <header class="institution-header">
+          <h3>${escapeHtml(education ? item.organization : item.title)}</h3>
+          <p class="institution-subtitle">${escapeHtml(education ? item.title : item.organization)}</p>
+          ${item.period ? `<p class="period">${escapeHtml(item.period)}</p>` : ''}
+        </header>
+        ${item.description || item.tags?.length || item.links?.length ? `<div class="institution-description">
+          ${item.description ? `<p>${escapeHtml(item.description)}</p>` : ''}
+          ${renderTags(item.tags)}${renderLinks(item.links)}
+        </div>` : ''}
+      </div>
+    </article>`;
+  };
   const renderResearch = item => `
     <article class="research-item">
       <h3><a href="research.html?id=${encodeURIComponent(item.slug)}">${escapeHtml(item.title)}</a></h3>
@@ -97,7 +114,7 @@
     ${renderVideo(overview.featuredVideo)}`;
   for (const name of ['research', 'publications', 'standards', 'conferences', 'awards', 'experience', 'education', 'skills']) {
     const section = data[name];
-    const renderer = name === 'publications' ? renderPublication : name === 'research' ? renderResearch : name === 'standards' ? renderStandard : renderItem;
+    const renderer = name === 'publications' ? renderPublication : name === 'research' ? renderResearch : name === 'standards' ? renderStandard : ['education', 'experience'].includes(name) ? item => renderInstitution(item, name) : renderItem;
     document.querySelector(`#${name} .content-list`).innerHTML = heading(name, section) + section.items.map(renderer).join('');
   }
   const resolveSection = name => ({overview: 'highlights', achievements: 'publications'}[name] || name);
