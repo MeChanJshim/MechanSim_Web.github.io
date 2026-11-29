@@ -47,8 +47,8 @@
       ${renderTags(item.tags)}${renderLinks(item.links)}
     </article>`;
   const renderPublication = item => `
-    <article class="publication${item.image ? '' : ' no-image'}${item.largeImage ? ' publication-large-image' : ''}">
-      ${item.image ? `<img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.imageAlt || `Preview for ${item.title}`)}" width="${item.largeImage ? 220 : 102}" height="${item.largeImage ? 165 : 104}" loading="lazy">` : ''}
+    <article class="publication${item.image ? '' : ' no-image'}">
+      ${item.image ? `<img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.imageAlt || `Preview for ${item.title}`)}" width="220" height="165" loading="lazy">` : ''}
       <div>
         ${item.period ? `<div class="publication-meta"><span class="period">${escapeHtml(item.period)}</span></div>` : ''}
         <h3>${escapeHtml(item.title)}</h3>
