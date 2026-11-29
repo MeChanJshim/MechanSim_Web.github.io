@@ -8,14 +8,26 @@
 \usepackage{enumitem}
 \usepackage{titlesec}
 \usepackage{tabularx}
+\usepackage{ragged2e}
+\usepackage{needspace}
 \usepackage[hidelinks]{hyperref}
 \usepackage{fancyhdr}
 
-\setmainfont{Georgia}
-\setsansfont{Arial}
-\definecolor{accent}{HTML}{17365D}
+\defaultfontfeatures{Path=../fonts/,Extension=.otf,Ligatures=TeX}
+\setmainfont{Pretendard-Regular}[
+  BoldFont=Pretendard-Bold,
+  ItalicFont=Pretendard-Regular,
+  ItalicFeatures={FakeSlant=0.12},
+  BoldItalicFont=Pretendard-Bold,
+  BoldItalicFeatures={FakeSlant=0.12}
+]
+\setsansfont{Pretendard-Regular}[BoldFont=Pretendard-Bold]
+\definecolor{ink}{HTML}{171717}
 \definecolor{muted}{HTML}{555555}
-\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent}
+\definecolor{rule}{HTML}{D8D8D8}
+\hypersetup{colorlinks=true,urlcolor=ink,linkcolor=ink,pdftitle={Jaeyun Sim - Curriculum Vitae},pdfauthor={Jaeyun Sim}}
+\AtBeginDocument{\fontsize{10}{12.25}\selectfont\color{ink}\raggedright}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
 \setlist[itemize]{leftmargin=1.15em,itemsep=1.5pt,topsep=2pt,parsep=0pt}
@@ -23,29 +35,29 @@
 \fancyhf{}
 \renewcommand{\headrulewidth}{0pt}
 \fancyfoot[C]{\footnotesize\color{muted} Jaeyun Sim \enspace\textbar\enspace Curriculum Vitae \enspace\textbar\enspace \thepage}
-\titleformat{\section}{\large\bfseries\sffamily\color{accent}}{}{0pt}{}[\vspace{-3pt}\color{accent}\titlerule]
-\titlespacing*{\section}{0pt}{9pt}{5pt}
+\titleformat{\section}{\fontsize{12}{14.5}\selectfont\bfseries\sffamily\color{ink}}{}{0pt}{}[\vspace{1pt}\color{rule}{\titlerule[0.4pt]}]
+\titlespacing*{\section}{0pt}{10pt}{5pt}
 \newcommand{\datedentry}[3]{%
-  \begin{tabularx}{\textwidth}{@{}X r@{}}
-    \textbf{#1} & \textbf{#2}\\[-1pt]
-    \multicolumn{2}{@{}l@{}}{\textit{#3}}
-  \end{tabularx}\vspace{1pt}}
+  \Needspace{4\baselineskip}%
+  \textbf{#1}\hfill{\small\color{muted}#2}\par\nobreak
+  {\small\color{muted}#3}\par\nobreak\vspace{1pt}}
 \newcommand{\pub}[1]{\item #1}
 
 \begin{document}
 
-\begin{center}
-  {\fontsize{23}{26}\selectfont\bfseries\sffamily Jaeyun Sim}\\[3pt]
-  {\large Ph.D. Candidate --- Learning-Based Force Control and Physical Human--Robot Interaction}\\[5pt]
-  Sungkyunkwan University, Republic of Korea\\[2pt]
+{\raggedright
+  {\fontsize{25}{29}\selectfont\bfseries Jaeyun Sim}\par\vspace{5pt}
+  {\fontsize{11}{14}\selectfont Ph.D. Candidate --- Learning-Based Force Control and Physical Human--Robot Interaction}\par\vspace{4pt}
+  {\color{muted}Sungkyunkwan University, Republic of Korea}\par\vspace{5pt}
+  {\small
   \href{mailto:wodbs1118@g.skku.edu}{wodbs1118@g.skku.edu}
   \enspace\textbar\enspace
   \href{https://scholar.google.co.kr/citations?user=zD0o-50AAAAJ}{Google Scholar}
   \enspace\textbar\enspace
   \href{https://github.com/MeChanJshim}{GitHub}
   \enspace\textbar\enspace
-  \href{https://mechanjshim.github.io/MechanSim_Web.github.io/}{Research Portfolio}
-\end{center}
+  \href{https://mechanjshim.github.io/MechanSim_Web.github.io/}{Research Portfolio}}\par
+}
 
 \section{Research Profile}
 My research focuses on learning-based force control that accounts for the dynamic characteristics of robot control systems. I develop algorithms that adapt robot interaction behavior to achieve stable and accurate force tracking under uncertain contact conditions. Building on this foundation, I investigate physical human--robot interaction and am currently collaborating on transferring human polishing skills to robots through imitation learning integrated with force control.
@@ -132,14 +144,13 @@ Learning-based force control; robot control dynamics; adaptive admittance contro
 \end{enumerate}
 
 
-\newpage
 \section{Standards}
 \begin{enumerate}[leftmargin=1.55em,itemsep=3pt,topsep=2pt]
   \pub{\textbf{Sim, J.} (proposer). ``Test Methods for Tool Orientation Alignment and Contact Force Control Performance of Robotic Systems.'' \textit{KOROS Forum Standard}, KOROS 1218:2026. Established, 2026. Technical committee: SC 8; standardization project: 2025-18.}
 \end{enumerate}
 
 \section{Awards and Honors}
-\begin{tabularx}{\textwidth}{@{}r X@{}}
+\begin{tabularx}{\textwidth}{@{}r Y@{}}
 2026 & Excellent Paper Award, Society for Standards, Certification and Safety\\
 2020 & Best Paper Award, Korean Society for Precision Engineering\\
 2018 & Excellent Paper Award, Korean Society of Manufacturing Technology Engineers\\
@@ -157,7 +168,7 @@ Learning-based force control; robot control dynamics; adaptive admittance contro
 \end{itemize}
 
 \section{Technical Skills}
-\begin{tabularx}{\textwidth}{@{}>{\bfseries}l X@{}}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries}l Y@{}}
 Programming & C++, Python, MATLAB; ROS/ROS 2\\
 Simulation & MuJoCo, NVIDIA Isaac Sim\\
 Control & Reinforcement-learning-based force control; admittance/impedance control; passivity-based control; fuzzy control; model predictive control\\
