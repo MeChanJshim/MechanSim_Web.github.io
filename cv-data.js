@@ -260,6 +260,7 @@ window.cvData = {
         title: "Measurement-Conditioned Variable Admittance Control for Physical Human–Robot Interaction Under Joint-Induced Force Disturbances",
         authors: "**Sim, J.**, Kim, Y., Kim, E.-C., Lee, S. Y., Sim, J. Y., & Choi, H. R.",
         image: "assets/publications/ijcas_2026_sim/images/paper-preview.png",
+        largeImage: true,
         imageAlt: "A researcher holding the robot's polishing teaching handle during a physical human–robot interaction experiment",
         links: [{ label: "DOI", url: "https://doi.org/10.1007/s12555-026-00283-4" }, { label: "Video", url: "https://www.youtube.com/watch?v=02RSvtKkkVw" }]
       },
