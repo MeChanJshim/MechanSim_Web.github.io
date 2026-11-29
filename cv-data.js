@@ -27,15 +27,6 @@ window.cvData = {
     ],
     intro: "My research focuses on learning-based force control that accounts for the dynamic characteristics of robot control systems. I develop algorithms that adapt robot interaction behavior to achieve stable and accurate force tracking under uncertain contact conditions. Building on this foundation, I investigate physical human–robot interaction and am currently collaborating on transferring human polishing skills to robots through imitation learning integrated with force control.",
 
-    // Add a YouTube or other video URL here when it is ready.
-    featuredVideo: {
-      label: "FEATURED RESEARCH VIDEO",
-      title: "IJCAS 2026 · Measurement-Conditioned Admittance Control",
-      description: "Weighted multi-channel filtering for physical human–robot interaction",
-      url: "https://www.youtube.com/watch?v=02RSvtKkkVw",
-      buttonLabel: "Watch video"
-    },
-
     focusCards: [
       {
         label: "ONGOING RESEARCH",

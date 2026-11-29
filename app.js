@@ -90,16 +90,6 @@
     <li><time>${escapeHtml(item.date)}</time>${item.tab
       ? `<button type="button" class="news-link" data-go="${escapeHtml(item.tab)}">${escapeHtml(item.title)}</button>`
       : `<span>${escapeHtml(item.title)}</span>`}</li>`).join('')}</ul>`;
-  const renderVideo = video => {
-    if (!video?.url) return '';
-    const match = video.url.match(/(?:youtu\.be\/|youtube(?:-nocookie)?\.com\/(?:watch\?v=|embed\/|shorts\/))([A-Za-z0-9_-]{11})/);
-    return `<details class="research-video">
-      <summary>Research video</summary>
-      <h3>${escapeHtml(video.title)}</h3><p>${escapeHtml(video.description)}</p>
-      ${match ? `<div class="youtube-frame"><iframe src="https://www.youtube-nocookie.com/embed/${escapeHtml(match[1])}" title="${escapeHtml(video.title)}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>` : ''}
-      ${renderLinks([{label: video.buttonLabel || 'Watch video', url: video.url}])}
-    </details>`;
-  };
   const overview = data.highlights;
   document.querySelector('#highlights .content-list').innerHTML = `
     <h1>About</h1>
@@ -110,8 +100,7 @@
     <h2 class="section-subheading">Selected publication</h2>
     ${data.publications.items.slice(0, 1).map(renderPublication).join('')}
     <h2 class="section-subheading">Current research</h2>
-    ${data.research.items.slice(0, 2).map(renderResearch).join('')}
-    ${renderVideo(overview.featuredVideo)}`;
+    ${data.research.items.slice(0, 2).map(renderResearch).join('')}`;
   for (const name of ['research', 'publications', 'standards', 'conferences', 'awards', 'experience', 'education', 'skills']) {
     const section = data[name];
     const renderer = name === 'publications' ? renderPublication : name === 'research' ? renderResearch : name === 'standards' ? renderStandard : ['education', 'experience'].includes(name) ? item => renderInstitution(item, name) : renderItem;
